@@ -12,9 +12,9 @@
   "devDependencies": {
     "@repo/linter": "workspace:*",
     "@repo/tsconfig": "workspace:*",
-    "eslint": "9.31.0",
-    "jiti": "^2.4.2",
-    "lucide-react": "0.525.0",
-    "typescript": "5.8.3"
+    "eslint": "9.36.0",
+    "jiti": "2.5.1",
+    "lucide-react": "0.544.0",
+    "typescript": "5.9.2"
   }
 }

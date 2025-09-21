@@ -10,6 +10,6 @@
     "cargo:remove": "cargo remove"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "2.6.2"
+    "@tauri-apps/cli": "2.8.4"
   }
 }
