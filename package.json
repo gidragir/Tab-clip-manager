@@ -1,6 +1,6 @@
 {
   "private": true,
-  "packageManager": "pnpm@10.6.2",
+  "packageManager": "pnpm@10.13.1",
   "scripts": {
     "dev": "turbo dev",
     "ui:dev": "pnpm --filter frontend run dev",
